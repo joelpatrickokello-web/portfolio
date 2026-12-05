@@ -69,29 +69,50 @@
 
 
 
-    <section id="projects" class="project-section">
-        <div class="project-container">
-            <div class="section-header">
-                <h2>Featured Project</h2>
+ <section id="projects" class="project-section">
+    <div class="project-container">
+        <div class="section-header">
+            <h2>Featured Project</h2>
+        </div>
+
+        <div class="featured-project-card">
+            <div class="project-image-wrapper">
+                <img src="my-pic.jpeg" alt="Smart Home Monitoring System" loading="lazy">
             </div>
+            <div class="project-content">
+                <h3>Smart Home Monitoring System</h3>
+                <p>An STM32-based smart home monitoring system that tracks temperature, humidity, motion, and
+                    distance, raises local alarms, captures photos on demand through Telegram, and logs sensor
+                    data to ThingSpeak over Wi-Fi.</p>
 
-            <div class="featured-project-card">
-                <div class="project-image-wrapper">
-                    <img src="my-pic.jpeg" alt="Featured Project">
-                </div>
-                <div class="project-content">
-                    <h3>Smart Room Monitoring System</h3>
-                    <p>Leading telemetry and ground station control architecture to ensure reliable data link
-                        transmission, tracking, and orbital diagnostics. Built with robust embedded systems, RF
-                        communications protocols, and advanced analytical pipelines.</p>
-                    <a href="#" class="btn-view-project">View Project</a>
+                <div class="project-details">
+                    <h4>Project Working</h4>
+                    <ol class="project-list">
+                        <li>The STM32 microcontroller is the central controller and continuously polls all connected sensors.</li>
+                        <li>The DHT11 sensor measures room temperature and humidity.</li>
+                        <li>The PIR sensor detects human motion, and the ultrasonic sensor measures distance to detect objects or intruders near doors and windows.</li>
+                        <li>When motion or a distance threshold breach is detected, the STM32 activates the buzzer as a local alarm.</li>
+                        <li>The ESP32-CAM connects to Wi-Fi and listens for text commands from a Telegram bot. When a command such as "photo" is received, it captures an image and uploads it to the Telegram chat.</li>
+                        <li>The STM32 sends the sensor readings to the Wi-Fi module, which uploads them to ThingSpeak for online logging, graphing, and remote viewing.</li>
+                        <li>The Bluetooth module sends the same readings to a paired phone for short-range, local monitoring.</li>
+                    </ol>
 
+                    <h4>Objectives</h4>
+                    <ol class="project-list">
+                        <li>Monitor temperature, humidity, motion, and proximity in real time.</li>
+                        <li>Provide an instant local alert through a buzzer when intrusion or abnormal activity is detected.</li>
+                        <li>Allow remote visual verification by requesting camera photos through Telegram.</li>
+                        <li>Log environmental data to ThingSpeak over Wi-Fi for remote viewing and trend analysis.</li>
+                        <li>Provide local Bluetooth access to live readings without needing an internet connection.</li>
+                        <li>Build a low-cost, modular, and expandable home monitoring solution.</li>
+                    </ol>
                 </div>
+
+                <a href="#" class="btn-view-project">View Project</a>
             </div>
         </div>
-    </section>
-
-
+    </div>
+</section>
 
 
 
