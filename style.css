@@ -829,7 +829,9 @@ h1 {
     height: 100%;
     object-fit: cover;
     display: block;
-    /* Dark background for the 3 Education emblem boxes */
+}
+
+/* Dark background for the 3 Education emblem boxes */
 .project-image-wrapper {
     background-color: #14181f;
 }
