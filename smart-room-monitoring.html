@@ -77,28 +77,49 @@
 
    <img src="PXL_20260831_131040755.MP.jpg" alt="Smart Room Monitoring System" class="project-banner">
 
+<h2>Overview &amp; Objective</h2>
+<p>
+  The Smart Room Monitoring System is an automated indoor safety, environmental, and access-monitoring solution built to track room conditions continuously, react promptly to abnormalities, and give remote visibility. Initially prototyped on an Arduino Uno R3 and developed for target firmware execution on an STM32 microcontroller, the system combines environmental and security sensing, automatic smoke ventilation and audible alarms, cloud telemetry logging via ThingSpeak, and on-demand visual checks through an ESP32-CAM and Telegram bot.
+</p>
 
-    <h2>Overview &amp; Objective</h2>
-    <p>
-      Write your full explanation of what the system monitors, why you built it, and how it works end-to-end.
-    </p>
+<h2>Hardware &amp; Sensors</h2>
+<ul>
+  <li><strong>Controller &amp; Connectivity:</strong> STM32 microcontroller for target firmware and peripheral control (with Arduino Uno R3 used during initial prototyping), paired with a Wi-Fi module for cloud/bot communication, a Bluetooth module for local wireless links, and an ESP32-CAM for on-demand image capture.</li>
+  <li><strong>Sensors &amp; Actuators:</strong> DHT11 sensor for temperature and humidity, a smoke sensor for smoke/air abnormalities, a PIR sensor for motion detection, an ultrasonic sensor for distance/proximity sensing, a reed switch at the door for open/closed state, an exhaust fan that activates to vent smoke once detected, and a buzzer that sounds when abnormalities occur.</li>
+  <li><strong>Power &amp; Wiring:</strong> Regulated power supply rails feeding the microcontroller, sensor nodes, fan/buzzer actuator stages, and wireless/camera modules over structured signal and power interconnects.</li>
+</ul>
 
-    <h2>Hardware &amp; Sensors</h2>
-    <ul>
-      <li><strong>Controller &amp; Connectivity:</strong> Add your microcontroller and Wi-Fi / ESP setup details.</li>
-      <li><strong>Sensors &amp; Actuators:</strong> List temperature, humidity, motion/distance sensors, buzzers, or camera modules.</li>
-      <li><strong>Power &amp; Wiring:</strong> Note voltage regulation, pin connections, or enclosure setup.</li>
-    </ul>
+<h2>Software, Cloud &amp; Visualization</h2>
+<p>
+  Firmware on the STM32 (following prototype validation on the Arduino Uno R3) polls the DHT11, smoke sensor, PIR sensor, ultrasonic sensor, and door reed switch, drives the buzzer on abnormal conditions, and switches on the fan when smoke is detected. Telemetry readings are sent over Wi-Fi to ThingSpeak for real-time graphs and historical tracking, local wireless interaction is supported via Bluetooth, and prompting the Telegram bot triggers the ESP32-CAM to capture and send a room snapshot on demand.
+</p>
 
-    <h2>Software, Cloud &amp; Visualization</h2>
-    <p>
-      Describe how sensor data is read, formatted, sent to the cloud dashboard, and monitored in real time.
-    </p>
+<h2>Testing, Challenges &amp; Outcomes</h2>
+<p>
+  Prototyping on the Arduino Uno R3 before moving to the STM32 helped validate sensor readings, actuator switching (smoke fan and abnormality buzzer), Wi-Fi/Bluetooth communication, ThingSpeak data updates, and Telegram-triggered ESP32-CAM image delivery while exposing integration issues that shaped the final design.
+</p>
 
-    <h2>Testing, Challenges &amp; Outcomes</h2>
-    <p>
-      Document calibration, troubleshooting, reliability improvements, and what you learned.
-    </p>
+<h3>Troubleshooting</h3>
+<ul>
+  <li><strong>False or Delayed Sensor Triggers:</strong> Checked sensor placement, signal lines, and threshold logic so motion (PIR), proximity (ultrasonic), door state (reed switch), temperature/humidity (DHT11), and smoke readings triggered alarms and ventilation accurately without erratic noise.</li>
+  <li><strong>Power &amp; Actuator Switching Stability:</strong> Isolated fan and buzzer switching from sensitive logic lines, verified common grounds, and checked supply stability so motor/alarm loads did not reset the controller or disrupt wireless modules.</li>
+  <li><strong>Cloud &amp; Telegram Image Delivery:</strong> Tested Wi-Fi connectivity, ThingSpeak update intervals, and ESP32-CAM snapshot requests through the Telegram bot to resolve connection drops, timing delays, and failed image fetches.</li>
+</ul>
+
+<h3>Reliability Improvements</h3>
+<ul>
+  <li><strong>Hardware &amp; Power Isolation:</strong> Added cleaner power distribution, proper decoupling/grounding, and dedicated driver/switching paths for the smoke exhaust fan and abnormality buzzer.</li>
+  <li><strong>Timing &amp; State Handling:</strong> Tuned polling intervals, debouncing/filtering, and alarm/ventilation triggers so abnormal events respond reliably without flooding alerts or missing real smoke/intrusion events.</li>
+  <li><strong>Staged Verification Workflow:</strong> Proved individual subsystems on the Arduino Uno R3 first, then structured the STM32 firmware and wireless/camera links for repeatable operation.</li>
+</ul>
+
+<h3>What I Learned</h3>
+<ul>
+  <li><strong>Prototyping vs. Target Firmware:</strong> Using the Arduino Uno R3 speeds up early hardware and sensor bring-up, while moving to the STM32 strengthens embedded firmware structure, peripheral control, and hardware discipline.</li>
+  <li><strong>System-Level Integration:</strong> Combining physical sensors, relays/drivers, Wi-Fi/Bluetooth links, cloud dashboards (ThingSpeak), and chat-triggered imaging (ESP32-CAM + Telegram) requires careful attention to power rails, timing, and error handling—not just isolated sensor code.</li>
+  <li><strong>End-to-End Debugging:</strong> Tracing faults across hardware wiring, microcontroller logic, network requests, and external APIs makes full IoT systems much easier to diagnose and maintain.</li>
+</ul>
+
   </main>
 </body>
 </html>
