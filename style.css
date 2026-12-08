@@ -829,7 +829,17 @@ h1 {
     height: 100%;
     object-fit: cover;
     display: block;
+    /* Dark background for the 3 Education emblem boxes */
+.project-image-wrapper {
+    background-color: #14181f;
 }
+
+.project-image-wrapper img {
+    mix-blend-mode: multiply;
+    filter: contrast(1.08) brightness(0.95);
+}
+
+
 
 .project-content {
     flex: 1;
