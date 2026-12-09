@@ -3,7 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Internships &amp; Training | Smart Room Monitoring System</title>
+  <title>Internships &amp; Training | Electrical &amp; Electronics Engineering</title>
+  <link rel="stylesheet" href="style.css" />
   <style>
     body {
       margin: 0;
@@ -19,19 +20,18 @@
       padding: 32px 20px 64px;
     }
 
-   .btn-back {
-  display: inline-block;
-  margin-bottom: 20px;
-  padding: 8px 14px;
-  background-color: #181b1f;
-  border: 1px solid #262b30;
-  border-radius: 8px;
-  color: #e6edf3;
-  text-decoration: none;
-  font-size: 0.95rem;
-  font-weight: 700;
-}
-
+    .btn-back {
+      display: inline-block;
+      margin-bottom: 20px;
+      padding: 8px 14px;
+      background-color: #181b1f;
+      border: 1px solid #262b30;
+      border-radius: 8px;
+      color: #e6edf3;
+      text-decoration: none;
+      font-size: 0.95rem;
+      font-weight: 700;
+    }
 
     .btn-back:hover {
       text-decoration: underline;
@@ -50,15 +50,22 @@
     }
 
     h2 {
-      margin-top: 32px;
-      margin-bottom: 10px;
+      margin-top: 36px;
+      margin-bottom: 12px;
       font-size: 1.35rem;
       border-bottom: 1px solid #262b30;
       padding-bottom: 6px;
     }
 
+    h3 {
+      margin-top: 18px;
+      margin-bottom: 6px;
+      font-size: 1.05rem;
+      color: #f3f6fa;
+    }
+
     ul {
-      margin-top: 8px;
+      margin-top: 6px;
       padding-left: 20px;
     }
 
@@ -80,39 +87,110 @@
 </head>
 <body>
   <main class="page-wrapper">
-    <a href="index.html" class="btn-back">&larr; Back to Projects</a>
+    <a href="index.html" class="btn-back">&larr; Back to Home</a>
 
     <h1>Internships &amp; Accelerator Experience</h1>
     <p class="lead">
-      Practical engineering exposure across power distribution at UEDCL, applied technology and prototyping at UIRI, and intensive product/engineering acceleration in the TIER program at EDIC.
+      Practical engineering exposure across power distribution and metering at UEDCL, industrial motors, installations, PLCs, and generators at UIRI, and applied product/engineering acceleration in the TIER program at EDIC.
     </p>
 
+    <!-- UEDCL SECTION -->
     <h2>UEDCL — Uganda Electricity Distribution Company Limited <span class="badge">Completed</span></h2>
     <p>
-      Completed an internship at UEDCL, gaining hands-on exposure to electrical distribution operations, field/technical workflows, safety discipline, and real-world engineering standards.
+      UEDCL operates and maintains electricity distribution networks and customer metering infrastructure, delivering power from substations to residential, commercial, and industrial consumers while managing network reliability, losses, and service quality. During my placement, I worked across distribution operations, metering activities, and transformer maintenance.
     </p>
+    <h3>What I Did &amp; Transformer Maintenance</h3>
+    <p>
+      I participated in routine field inspections, metering work, and <strong>transformer maintenance</strong> activities. This included checking transformer condition, oil levels and integrity/insulation checks as applicable on site, inspecting bushings, connections, and protective/earthing arrangements, observing load/metering measurements, and following strict isolation, lockout/tagout, and personal protective equipment (PPE) procedures before touching live or distribution equipment.
+    </p>
+    <h3>Problems Encountered</h3>
     <ul>
-      <li><strong>Key Focus:</strong> Electrical distribution systems, operational procedures, safety practices, and structured reporting.</li>
-      <li><strong>Takeaway:</strong> Built stronger discipline around reliability, safety compliance, and troubleshooting practical electrical systems.</li>
+      <li><strong>Safety &amp; De-energization discipline:</strong> Working near distribution lines, transformers, and meter points leaves zero margin for shortcuts—verifying isolation and wearing full PPE had to be second nature before every task.</li>
+      <li><strong>Field wear, uneven loads &amp; metering/connection faults:</strong> Aging components, loose terminations, environmental exposure, and imbalanced or fluctuating loads required methodical fault-tracing rather than guesswork.</li>
+      <li><strong>Weather &amp; operational constraints:</strong> Outdoor field schedules and active customer service demands meant planning work windows carefully and logging clear, accurate status reports.</li>
+    </ul>
+    <h3>Learning Outcomes &amp; Objectives</h3>
+    <ul>
+      <li>Understand end-to-end electricity distribution workflows—from transformer step-down and network protection to customer metering and fault response.</li>
+      <li>Build strict habits around electrical safety, clear communication with field crews, and accurate technical reporting.</li>
+      <li>Strengthen practical diagnostic skills when inspecting transformers, terminations, and metering installations.</li>
     </ul>
 
+    <!-- 2-Image Grid at End of UEDCL -->
+    <div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; margin-top: 1.25rem;">
+      <div style="background-color: #14171c; border: 1px solid #262b30; border-radius: 10px; padding: 0.5rem;">
+        <img src="attachments/uedcl-1.jpg" alt="UEDCL transformer maintenance and distribution field work" style="width: 100%; height: 150px; object-fit: cover; border-radius: 7px; display: block;">
+      </div>
+      <div style="background-color: #14171c; border: 1px solid #262b30; border-radius: 10px; padding: 0.5rem;">
+        <img src="attachments/uedcl-2.jpg" alt="UEDCL metering and electrical inspection" style="width: 100%; height: 150px; object-fit: cover; border-radius: 7px; display: block;">
+      </div>
+    </div>
+
+    <!-- UIRI SECTION -->
     <h2>UIRI — Uganda Industrial Research Institute <span class="badge">Completed</span></h2>
     <p>
-      Completed an internship at UIRI, focusing on applied research, hardware/system development, and practical engineering execution—supporting work such as the Smart Room Monitoring System.
+      UIRI supports industrial value addition, applied research, prototyping, and technical training for local industry and SMEs. At UIRI, my hands-on work centered on <strong>motors and motor maintenance</strong>, <strong>industrial electrical installations</strong>, <strong>PLCs (Programmable Logic Controllers)</strong>, and <strong>generator maintenance</strong>.
     </p>
+    <h3>What I Did</h3>
+    <p>
+      I worked on inspecting, servicing, and testing electric motors and drive setups, carrying out industrial wiring and installation tasks, examining and working with PLC-controlled automation logic and I/O wiring, and supporting routine generator maintenance and readiness checks.
+    </p>
+    <h3>Problems Encountered</h3>
     <ul>
-      <li><strong>Key Focus:</strong> Prototyping, sensor and microcontroller integration, testing, and iterative problem-solving.</li>
-      <li><strong>Takeaway:</strong> Strengthened end-to-end build-and-debug habits when moving ideas from initial hardware tests to working systems.</li>
+      <li><strong>Motor &amp; mechanical/electrical faults:</strong> Diagnosing issues such as abnormal vibration, overheating, bearing wear, insulation/winding concerns, or starting/control faults required step-by-step isolation of electrical vs. mechanical causes.</li>
+      <li><strong>Industrial installation &amp; wiring accuracy:</strong> Routing cables cleanly, terminating controls securely, and matching drawings to physical hardware demanded careful verification to avoid miswiring or trips.</li>
+      <li><strong>PLC logic vs. field sensor/actuator issues:</strong> When an automated sequence stalled, distinguishing between PLC logic/input states and real-world field switches, sensors, or contactors took structured testing.</li>
+      <li><strong>Generator maintenance &amp; reliability checks:</strong> Checking fuel, battery/starting, cooling, lubrication, and output/control conditions highlighted how small neglected items can cause startup or load failures.</li>
+    </ul>
+    <h3>Learning Outcomes &amp; Objectives</h3>
+    <ul>
+      <li>Gain practical competence in motor maintenance, industrial electrical installation standards, PLC control concepts, and generator servicing.</li>
+      <li>Develop systematic troubleshooting skills across power circuits, control panels, and rotating machinery.</li>
+      <li>Connect industrial control and reliability principles directly to hands-on engineering builds and lab work.</li>
     </ul>
 
+    <!-- 2-Image Grid at End of UIRI -->
+    <div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; margin-top: 1.25rem;">
+      <div style="background-color: #14171c; border: 1px solid #262b30; border-radius: 10px; padding: 0.5rem;">
+        <img src="attachments/uiri-1.jpg" alt="UIRI motor maintenance and industrial installation" style="width: 100%; height: 150px; object-fit: cover; border-radius: 7px; display: block;">
+      </div>
+      <div style="background-color: #14171c; border: 1px solid #262b30; border-radius: 10px; padding: 0.5rem;">
+        <img src="attachments/uiri-2.jpg" alt="UIRI PLC systems and generator maintenance" style="width: 100%; height: 150px; object-fit: cover; border-radius: 7px; display: block;">
+      </div>
+    </div>
+
+    <!-- EDIC TIER SECTION -->
     <h2>EDIC — TIER Program (Technology Innovation Enterprise Accelerator) <span class="badge">Current</span></h2>
     <p>
-      Currently participating in the TIER program at the Engineering Development and Innovation Centre (EDIC), developing engineering, prototyping, and innovation skills toward scalable, practical technology solutions.
+      The Engineering Development and Innovation Centre (EDIC) TIER program accelerates practical engineering solutions—guiding participants from raw technical concepts through prototyping, testing, validation, and structured project execution.
     </p>
+    <h3>What I Did</h3>
+    <p>
+      I am actively building and iterating on practical engineering solutions, breaking down system architecture, testing hardware/software integrations, documenting design choices, and refining prototypes through mentor feedback and structured milestones.
+    </p>
+    <h3>Problems Encountered</h3>
     <ul>
-      <li><strong>Current Focus:</strong> Intensive engineering development, structured project execution, and turning technical concepts into viable solutions.</li>
-      <li><strong>Takeaway:</strong> Refining technical depth, documentation, and real-world build quality alongside peers and mentors.</li>
+      <li><strong>Moving from concept to reliable prototype:</strong> Bridging theory and working hardware/systems often exposes edge cases, noisy signals, or component mismatches that only show up during testing.</li>
+      <li><strong>Scope &amp; time management:</strong> Balancing accelerator milestones, iterative debugging, university coursework, and training schedules requires clear prioritization and steady daily progress.</li>
+      <li><strong>Validation &amp; clear documentation:</strong> Proving that a solution works consistently—and explaining why design decisions were made—requires disciplined testing and records.</li>
     </ul>
+    <h3>Learning Outcomes &amp; Objectives</h3>
+    <ul>
+      <li>Turn engineering ideas into structured, testable prototypes with clear milestones and technical documentation.</li>
+      <li>Strengthen iterative problem-solving, design trade-off analysis, and team/mentor collaboration.</li>
+      <li>Build practical engineering discipline aimed at scalable, real-world problem solving.</li>
+    </ul>
+
+    <!-- 2-Image Grid at End of EDIC -->
+    <div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; margin-top: 1.25rem;">
+      <div style="background-color: #14171c; border: 1px solid #262b30; border-radius: 10px; padding: 0.5rem;">
+        <img src="attachments/edic-1.jpg" alt="EDIC TIER program prototyping session" style="width: 100%; height: 150px; object-fit: cover; border-radius: 7px; display: block;">
+      </div>
+      <div style="background-color: #14171c; border: 1px solid #262b30; border-radius: 10px; padding: 0.5rem;">
+        <img src="attachments/edic-2.jpg" alt="EDIC TIER program engineering review and testing" style="width: 100%; height: 150px; object-fit: cover; border-radius: 7px; display: block;">
+      </div>
+    </div>
   </main>
 </body>
 </html>
+
